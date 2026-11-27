@@ -1,0 +1,106 @@
+{
+  "item": {
+    "id": "com.jpf.wrist.schoolcrossing",
+    "restype": "quick_app",
+    "name": "放学过街",
+    "description": "放学铃响了，背着橘色书包的小浣熊要穿过车流、骑行道和小河。轻点前跳，横划侧跳。在安全岛等空档，踩上木筏随它漂，再看准时机跳到岸上。\n\n连续穿越可以积累连跳，越往后路况变化越多。24 行是途中里程碑，之后还能继续挑战。支持离线游玩和保存最远纪录，失败后可以立即重开。",
+    "preview": [
+      "media/01-street.png",
+      "media/02-raft.png",
+      "media/03-band9.png",
+      "media/04-round.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "Jip79078",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-redmi5-6-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-redmi5-6-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-redmi5-6-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-pro-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-band9-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-pro-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
+      "versionCode": 3
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/school-crossing-round480-v1.0.0.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
