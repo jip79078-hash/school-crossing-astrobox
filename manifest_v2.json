@@ -19,87 +19,93 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "手环小游戏玩家交流群 🎮",
+      "url": "https://qm.qq.com/q/6S09L9PS6I",
+      "icon": "chats"
+    }
+  ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-redmi5-6-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-redmi5-6-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmrw5xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-redmi5-6-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-redmi5-6-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-redmi5-6-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-redmi5-6-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-pro-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-pro-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-band10-11-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-band10-11-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-band9-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-band9-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-pro-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-pro-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmws3": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-round466-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmws4xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-round466-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmws441": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-round466-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmws4": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-round466-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmws541": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-round466-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-round466-v1.0.3.rpk",
+      "versionCode": 6
     },
     "xmws5": {
-      "version": "1.0.0",
-      "file_name": "downloads/school-crossing-round480-v1.0.0.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/school-crossing-round480-v1.0.3.rpk",
+      "versionCode": 6
     }
   },
   "ext": {}
